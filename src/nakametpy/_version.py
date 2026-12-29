@@ -5,4 +5,4 @@
 
 
 def get_version():
-    return '2026.1.0'
+    return '2027.1.0'
